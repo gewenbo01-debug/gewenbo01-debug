@@ -46,6 +46,16 @@
 
 ---
 
+## ⚡ Live SaaS, MCP & x402 Monetized Micro-Services
+
+| 产品 / 服务 | 线上入口 | 变现模式与核心能力 |
+| :--- | :--- | :--- |
+| **PayRail Radar** | [payrail-radar.vercel.app](https://payrail-radar.vercel.app) · [x402scan](https://www.x402scan.com/server/ff82bba6-6759-4232-9aa0-23422c79737e) | 独立开发者与 SaaS 多通道净收益计算器（Stripe / Paddle / LemonSqueezy / Gumroad / PayPal / 微信支付宝 / Base USDC）+ 6 个程序化 SEO 对比页 + 链上 USDC 实时验签发证（$19 Pro Kit）+ x402 费率审计（$0.005）& Remote MCP |
+| **AgentRead x402** | [agentread-x402.vercel.app](https://agentread-x402.vercel.app) · [Glama](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/agentread-x402) | 免费 DNS/SPF/DMARC/TLS 与 AI-Readiness 探针 + x402 付费网页转 Markdown（$0.005）与全站安全技术栈审计（$0.015）+ Official MCP Registry |
+| **ChainPulse x402** | [chainpulse-x402.vercel.app](https://chainpulse-x402.vercel.app) · [Glama](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chainpulse-x402) | 免费 5 链 Gas 预言机 & Calldata 风险解码 + x402 付费 EVM 钱包审计（$0.01）与合约安全扫描（$0.02）+ Official MCP Registry |
+
+---
+
 ## 🎯 开源美金悬赏与高韧性代码交付 (Open Source Bounty Track Record)
 
 专注于高防御性、全密封（Hermetic）单测、零异常泄漏的高价值代码交付：
