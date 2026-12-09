@@ -8,7 +8,7 @@
 
 Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 4 production ZIP downloads automatically** (paste the same `txHash` into each `/api/verify-tx` box):
 
-1. **Send `$59 USDC`** on Base / Polygon / Ethereum to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (`gewenbo.eth`) — or pay via [**PayPal**](https://paypal.me/gewenbo888) / [**WeChat & Alipay Portal**](https://psyverse.fun/payment).
+1. **Unified Storefront & Instant Checkout**: [**sovereign-ai-hub.vercel.app**](https://sovereign-ai-hub.vercel.app) (interactive ROI calculator + instant `$59` Base/Polygon/ETH USDC auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 2. **Unlock all 4 ZIP kits** instantaneously: [MCP Shield ($29)](https://mcp-shield-x402.vercel.app/) · [x402 LaunchKit ($29)](https://x402-launch-kit-omega.vercel.app/) · [TokenMargin ($19)](https://tokenmargin-radar.vercel.app/) · [PayRail ($19)](https://payrail-radar.vercel.app/#pro-kit).
 
 ---
