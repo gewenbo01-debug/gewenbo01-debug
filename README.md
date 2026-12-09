@@ -50,6 +50,7 @@
 
 | 产品 / 服务 | 线上入口 | 变现模式与核心能力 |
 | :--- | :--- | :--- |
+| **MCP Shield x402** | [mcp-shield-x402.vercel.app](https://mcp-shield-x402.vercel.app) · [GitHub](https://github.com/gewenbo01-debug/mcp-shield-x402) | 远程 Streamable HTTP MCP 工具投毒/SSRF/注解 12 项实时安全审计 + 5 篇 SEO 指南 + 链上 USDC 自动发包 **$29 MCP Hardening Kit ZIP** + x402 深度审计（$0.01）& Official MCP Registry |
 | **TokenMargin Radar** | [tokenmargin-radar.vercel.app](https://tokenmargin-radar.vercel.app) · [x402scan](https://www.x402scan.com/server/56c6b1f9-450f-4cf0-93cb-0a4954d6d605) | 12 款主流 LLM API 实时计费与缓存/批处理模拟器 + 5 篇程序化 SEO 对比页 + 链上 USDC 实时验签自动发包 **$19 Router Kit ZIP** + x402 路由优化（$0.005）& Official MCP Registry |
 | **x402 LaunchKit** | [x402-launch-kit-omega.vercel.app](https://x402-launch-kit-omega.vercel.app) · [x402scan](https://www.x402scan.com/server/664402da-1b53-41be-93ea-f73b6d2e764d) | 10 项指标 x402 & Remote MCP 在线评分体检工具 + 4 篇 SEO 指南 + 链上 USDC 实时验签自动发包 **$29 生产级 ZIP 启动套件** + x402 深度体检（$0.01）& Official MCP Registry |
 | **PayRail Radar** | [payrail-radar.vercel.app](https://payrail-radar.vercel.app) · [x402scan](https://www.x402scan.com/server/ff82bba6-6759-4232-9aa0-23422c79737e) | 独立开发者与 SaaS 多通道净收益计算器（Stripe / Paddle / LemonSqueezy / Gumroad / PayPal / 微信支付宝 / Base USDC）+ 6 个程序化 SEO 对比页 + 链上 USDC 实时验签发证（$19 Pro Kit）+ x402 费率审计（$0.005）& Remote MCP |
