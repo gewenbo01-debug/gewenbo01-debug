@@ -4,12 +4,12 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-16-Kit Bundle — **$59 USDC** (Save $325 vs $384 Separate)
+## 🎁 Sovereign AI Builder All-17-Kit Bundle — **$59 USDC** (Save $344 vs $403 Separate)
 
-Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 16 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
+Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 17 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
 
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` Base/Polygon/ETH USDC auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
-2. **Or unlock individual kits**: [InvoiceMint ($19)](https://invoicemint.psyverse.fun/) · [LaunchAtlas ($29)](https://launchatlas.psyverse.fun/) · [MailPulse ($19)](https://mailpulse.psyverse.fun/) · [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
+2. **Or unlock individual kits**: [PriceCraft ($19)](https://pricecraft.psyverse.fun/) · [InvoiceMint ($19)](https://invoicemint.psyverse.fun/) · [LaunchAtlas ($29)](https://launchatlas.psyverse.fun/) · [MailPulse ($19)](https://mailpulse.psyverse.fun/) · [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
 
 ---
 
@@ -17,6 +17,7 @@ Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 Launch
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **PriceCraft x402** | [pricecraft.psyverse.fun](https://pricecraft.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/pricecraft-x402) | SSRF-safe 12-check SaaS pricing page teardown, 3-tier decoy & 25-country PPP architect + CLI + **$19 Monetization Kit ZIP** + `$0.01` x402 `/api/pricing-teardown` & `/mcp` |
 | **InvoiceMint x402** | [invoicemint.psyverse.fun](https://invoicemint.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/invoicemint-x402) | Free deterministic <5ms A4 PDF 1.4 builder & 28-country VAT/W-8BEN checker + **$19 Billing Kit ZIP** + `$0.005` x402 `/api/invoice-pdf` & `/mcp` |
 | **LaunchAtlas x402** | [launchatlas.psyverse.fun](https://launchatlas.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/launchatlas-x402) | 36+ audited AI/SaaS/MCP launch directories, paid-trap filter, 12-point SSRF-safe preflight + CLI + **$29 Distribution Kit ZIP** + `$0.01` x402 `/api/launch-audit` & `/mcp` |
 | **MailPulse x402** | [mailpulse.psyverse.fun](https://mailpulse.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/mailpulse-x402) | Recursive RFC 7208 SPF 10-lookup trap, 16-selector DKIM, DMARC 2026, spam linter + MV3 Chrome Extension + **$19 Ops Kit ZIP** + `$0.008` x402 & `/mcp` |
