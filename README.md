@@ -4,9 +4,9 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-21-Kit Bundle — **$59 USDC** (Save $421 vs $509 Separate)
+## 🎁 Sovereign AI Builder All-22-Kit Bundle — **$59 USDC** (Save $421 vs $538 Separate)
 
-Instead of paying $509 across twenty separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 21 production kits in one instant ZIP download**:
+Instead of paying $538 across twenty separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 21 production kits in one instant ZIP download**:
 
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 2. **Or unlock individual kits**: [TaxNexus ($19)](https://taxnexus.psyverse.fun/) · [ChargebackShield ($29)](https://chargeback.psyverse.fun/) · [FilingPulse ($29)](https://filingpulse.psyverse.fun/) · [PriceCraft ($19)](https://pricecraft.psyverse.fun/) · [InvoiceMint ($19)](https://invoicemint.psyverse.fun/) · [LaunchAtlas ($29)](https://launchatlas.psyverse.fun/) · [MailPulse ($19)](https://mailpulse.psyverse.fun/) · [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
@@ -69,3 +69,5 @@ Instead of paying $509 across twenty separate kits, **one single `$59+ USDC/USDT
 - **Twitter / X**: [@TrustlessX](https://twitter.com/TrustlessX)
 - **GitHub**: [@gewenbo01-debug](https://github.com/gewenbo01-debug)
 - **Email**: `gewenbo888@gmail.com`
+
+- **RivalWatch x402** (`https://rivalwatch.psyverse.fun`) — Multi-competitor live pricing, positioning diff & sales battlecard engine (`$0.02` Base USDC x402 / MCP / A2A / `$29` Kit)
