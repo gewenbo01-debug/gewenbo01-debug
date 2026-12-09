@@ -4,7 +4,7 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-17-Kit Bundle — **$59 USDC** (Save $344 vs $403 Separate)
+## 🎁 Sovereign AI Builder All-18-Kit Bundle — **$59 USDC** (Save $373 vs $432 Separate)
 
 Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 17 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
 
@@ -17,6 +17,7 @@ Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 Launch
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **FilingPulse x402** | Live SEC EDGAR ASC 606 XBRL 10-K financials, Form 4/144 insider velocity & GLEIF LEI KYB | [filingpulse.psyverse.fun](https://filingpulse.psyverse.fun) · `$0.02 x402` / `$29 Kit` |
 | **PriceCraft x402** | [pricecraft.psyverse.fun](https://pricecraft.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/pricecraft-x402) | SSRF-safe 12-check SaaS pricing page teardown, 3-tier decoy & 25-country PPP architect + CLI + **$19 Monetization Kit ZIP** + `$0.01` x402 `/api/pricing-teardown` & `/mcp` |
 | **InvoiceMint x402** | [invoicemint.psyverse.fun](https://invoicemint.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/invoicemint-x402) | Free deterministic <5ms A4 PDF 1.4 builder & 28-country VAT/W-8BEN checker + **$19 Billing Kit ZIP** + `$0.005` x402 `/api/invoice-pdf` & `/mcp` |
 | **LaunchAtlas x402** | [launchatlas.psyverse.fun](https://launchatlas.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/launchatlas-x402) | 36+ audited AI/SaaS/MCP launch directories, paid-trap filter, 12-point SSRF-safe preflight + CLI + **$29 Distribution Kit ZIP** + `$0.01` x402 `/api/launch-audit` & `/mcp` |
