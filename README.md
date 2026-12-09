@@ -4,9 +4,9 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-20-Kit Bundle — **$59 USDC** (Save $421 vs $480 Separate)
+## 🎁 Sovereign AI Builder All-21-Kit Bundle — **$59 USDC** (Save $421 vs $509 Separate)
 
-Instead of paying $480 across twenty separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 20 production kits in one instant ZIP download**:
+Instead of paying $509 across twenty separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 21 production kits in one instant ZIP download**:
 
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 2. **Or unlock individual kits**: [TaxNexus ($19)](https://taxnexus.psyverse.fun/) · [ChargebackShield ($29)](https://chargeback.psyverse.fun/) · [FilingPulse ($29)](https://filingpulse.psyverse.fun/) · [PriceCraft ($19)](https://pricecraft.psyverse.fun/) · [InvoiceMint ($19)](https://invoicemint.psyverse.fun/) · [LaunchAtlas ($29)](https://launchatlas.psyverse.fun/) · [MailPulse ($19)](https://mailpulse.psyverse.fun/) · [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
@@ -17,6 +17,7 @@ Instead of paying $480 across twenty separate kits, **one single `$59+ USDC/USDT
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **LeadPulse x402** | Zero-API-key B2B enrichment, 28 tech/ATS signals, DoH MX/DMARC & RDAP age | [leadpulse.psyverse.fun](https://leadpulse.psyverse.fun) | `$0.015` x402 / `$29` Kit |
 | **TaxNexus x402** | [taxnexus.psyverse.fun](https://taxnexus.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/taxnexus-x402) | 51-state US Economic Nexus + 9-region Global Digital VAT/GST (€0 non-EU trap), Stripe Tax vs MoR breakeven & `%PDF-1.4` memo + **$19 Kit ZIP** + `$0.01` x402 & `/mcp` |
 | **ChargebackShield x402** | [chargeback.psyverse.fun](https://chargeback.psyverse.fun) · [Glama](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/chargeback-shield-x402) | Visa CE3.0 eligibility evaluator, 10-point merchant descriptor/refund audit & deterministic `%PDF-1.4` dispute packet + **$29 Defense Kit ZIP** + `$0.02` x402 & `/mcp` |
 | **FilingPulse x402** | [filingpulse.psyverse.fun](https://filingpulse.psyverse.fun) · [Glama](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/filingpulse-x402) | Live SEC EDGAR ASC 606 XBRL 10-K financials, Form 4/144 insider velocity & GLEIF LEI KYB + **$29 Quant Kit ZIP** + `$0.02` x402 & `/mcp` |
