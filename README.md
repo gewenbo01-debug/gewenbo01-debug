@@ -4,12 +4,12 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-14-Kit Bundle — **$59 USDC** (Save $277 vs $336 Separate)
+## 🎁 Sovereign AI Builder All-15-Kit Bundle — **$59 USDC** (Save $306 vs $365 Separate)
 
-Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 14 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
+Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 15 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
 
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` Base/Polygon/ETH USDC auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
-2. **Or unlock individual kits**: [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
+2. **Or unlock individual kits**: [LaunchAtlas ($29)](https://launchatlas.psyverse.fun/) · [MailPulse ($19)](https://mailpulse.psyverse.fun/) · [SaaSStack ($29)](https://saasstack.psyverse.fun/) · [YieldPulse ($29)](https://yieldpulse.psyverse.fun/) · [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
 
 ---
 
@@ -17,6 +17,8 @@ Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 Launch
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **LaunchAtlas x402** | [launchatlas.psyverse.fun](https://launchatlas.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/launchatlas-x402) | 36+ audited AI/SaaS/MCP launch directories, paid-trap filter, 12-point SSRF-safe preflight + CLI + **$29 Distribution Kit ZIP** + `$0.01` x402 `/api/launch-audit` & `/mcp` |
+| **MailPulse x402** | [mailpulse.psyverse.fun](https://mailpulse.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/mailpulse-x402) | Recursive RFC 7208 SPF 10-lookup trap, 16-selector DKIM, DMARC 2026, spam linter + MV3 Chrome Extension + **$19 Ops Kit ZIP** + `$0.008` x402 & `/mcp` |
 | **SaaSStack Radar** | [saasstack.psyverse.fun](https://saasstack.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/saasstack-radar) | 16-vendor Cloud/GPU TCO & overage cliff calculator, 12 B2B affiliate audits, 12 pSEO comparison pages + CLI + **$29 pSEO Kit ZIP** / **$99 Sponsor** + `$0.01` x402 & `/mcp` |
 | **YieldPulse x402** | [yieldpulse.psyverse.fun](https://yieldpulse.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/yieldpulse-x402) | Live 6-chain DeFi & stablecoin Net-APY oracle (14,900+ pools, gas-breakeven math) + CLI + **$29 Treasury Kit ZIP** + `$0.01` x402 `/api/yield-oracle` & `/mcp` |
 | **ClauseRadar x402** | [clauseradar.psyverse.fun](https://clauseradar.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/clauseradar-x402) | Free 15-rule MSA, NDA & AI-Terms red-flag scanner + local CLI + **$29 Contract Vault ZIP** + `$0.02` x402 `/api/redline-audit` & `/mcp` |
