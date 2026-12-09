@@ -4,12 +4,12 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-10-Kit Bundle — **$59 USDC** (Save $171 vs $230 Separate)
+## 🎁 Sovereign AI Builder All-11-Kit Bundle — **$59 USDC** (Save $200 vs $259 Separate)
 
-Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 10 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
+Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 LaunchKit $29` + `TokenMargin $19` + `PayRail $19`), **one single `$59+ USDC` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Polygon, or Ethereum) unlocks **all 11 production ZIP downloads in one instant download** (paste the same `txHash` into each `/api/verify-tx` box):
 
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` Base/Polygon/ETH USDC auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
-2. **Or unlock individual kits**: [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
+2. **Or unlock individual kits**: [ClauseRadar ($29)](https://clauseradar.psyverse.fun/) · [DepGuard ($19)](https://depguard.psyverse.fun/) · [NameScope ($19)](https://namescope.psyverse.fun/) · [SkillGuard ($19)](https://skillguard.psyverse.fun/) · [PolicyPulse ($19)](https://policypulse.psyverse.fun/) · [GeoPulse GEO ($29)](https://geopulse.psyverse.fun/) · [ShipGuard ($29)](https://shipguard.psyverse.fun/) · [MCP Shield ($29)](https://mcp-shield.psyverse.fun/) · [x402 LaunchKit ($29)](https://x402-kit.psyverse.fun/) · [TokenMargin ($19)](https://tokenmargin.psyverse.fun/) · [PayRail ($19)](https://payrail.psyverse.fun/#pro-kit).
 
 ---
 
@@ -17,6 +17,7 @@ Instead of paying $96 across four separate kits (`MCP Shield $29` + `x402 Launch
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **ClauseRadar x402** | [clauseradar.psyverse.fun](https://clauseradar.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/clauseradar-x402) | Free 15-rule MSA, NDA & AI-Terms red-flag scanner + local CLI + **$29 Contract Vault ZIP** + `$0.02` x402 `/api/redline-audit` & `/mcp` |
 | **DepGuard x402** | [depguard.psyverse.fun](https://depguard.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/depguard-x402) | Free npm & PyPI AI slopsquatting, OSV.dev CVE, typosquatting & AGPL/GPL license scanner + CLI + **$19 CI Kit ZIP** + `$0.01` x402 `/api/deep-audit` & `/mcp` |
 | **NameScope x402** | [namescope.psyverse.fun](https://namescope.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/namescope-x402) | Free 14-surface RDAP domain (`.com`/`.ai`/`.io`/`.dev`/`.fun`), npm/PyPI/crates.io/GitHub & Bluesky scanner + **$19 Launch Kit ZIP** + `$0.01` x402 `/api/deep-check` & `/mcp` |
 | **SkillGuard x402** | [skillguard.psyverse.fun](https://skillguard.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/skillguard-x402) | Free 12-rule `SKILL.md`, `CLAUDE.md` & `.cursorrules` supply-chain scanner + local CLI + **$19 Hardening Kit ZIP** + `$0.01` x402 `/api/deep-audit` & `/mcp` |
