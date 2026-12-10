@@ -17,6 +17,7 @@ Instead of paying $682 across twenty-eight separate kits, **one single `$59+ USD
 
 | Product | Live Endpoint & Directories | What It Solves + Monetization |
 | :--- | :--- | :--- |
+| **PerpPulse x402 (CLI/MCP)** | [GitHub v1.0.0](https://github.com/gewenbo01-debug/perppulse-x402) · `npx -y github:gewenbo01-debug/perppulse-x402 --arb` | Live 235-market Hyperliquid funding rate arbitrage, L2 book VWAP slippage & wallet liquidation-distance guard + **$29 Quant Kit** |
 | **CloudPulse x402** | [cloudpulse.psyverse.fun](https://cloudpulse.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/cloudpulse-x402) | 10-provider Cloud Egress ($0.15/GB Vercel vs $0/GB R2), AWS NAT tax & 6-cloud GPU Arbitrage + **$19 Infra Kit ZIP** + `$0.01` x402 & `/mcp` |
 | **OfferPulse x402** | [offerpulse.psyverse.fun](https://offerpulse.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/offerpulse-x402) | Unit Economics, Break-Even ROAS, Value-Stack Bundle vs Flat-Discount Death Spiral & Copy Bias Gate + **$19 Economics Kit ZIP** + `$0.01`/`$0.005` x402 & `/mcp` |
 | **TokenRisk x402** | [tokenrisk.psyverse.fun](https://tokenrisk.psyverse.fun) · [GitHub](https://github.com/gewenbo01-debug/tokenrisk-x402) | Multi-oracle Base/EVM token honeypot, sell-tax, bytecode & DEX liquidity risk engine (GoPlus + Honeypot.is + DexScreener + EVM RPC) + **$29 Pre-Trade Guard Kit ZIP** + `$0.005`/`$0.015` x402 & `/mcp` |
