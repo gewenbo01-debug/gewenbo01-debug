@@ -4,12 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-45-Kit Bundle — **$59 USDC** (Save $996 vs $1,055 Separate)
+## 🎁 Sovereign AI Builder All-47-Kit Bundle — **$59 USDC** (Save $1,034 vs $1,093 Separate)
 
-Instead of paying $1,055 across forty-five separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 45 production kits in one instant ZIP download**:
+Instead of paying $1,093 across forty-seven separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 47 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **PlacePulse x402 (`$19 Kit` / `$0.002` x402)** — Zero-API-key Local Business & POI Search (OSM Photon+Nominatim), Global Weather & US AQI (Open-Meteo) and Haversine Geo Matrix: [**places.psyverse.fun**](https://places.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/placepulse-x402)
+- **IpPulse x402 (`$19 Kit` / `$0.003–$0.03` x402)** — Zero-API-key IP Geolocation, ASN/BGP, 14,269 Cloud/Tor/Spamhaus DROP CIDRs & 25-IP Batch Fraud Screen: [**ippulse.psyverse.fun**](https://ippulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/ippulse-x402)
 - **EntityPulse x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key Brazil CNPJ Receita Federal verification (BrasilAPI + CNPJ.ws failover), Global GLEIF LEI lookup & domain SPF/DMARC/TLS KYB trust auditor: [**entity.psyverse.fun**](https://entity.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/entitypulse-x402)
 - **SolPulse x402 (`$19 Kit` / `$0.002` x402)** — Zero-API-key Solana priority-fee percentiles (`p25/p50/p75/p90`), Jito bundle tip floor, tx balance-delta inspector & SPL/Token-2022 mint rug audit: [**solpulse.psyverse.fun**](https://solpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/solpulse-x402)
 - **GasPulse x402 (`$19 Kit` / `$0.001–$0.002` x402)** — Zero-API-key Base L2 & EVM EIP-1559 fee percentiles (`p25/p50/p75/p90`), 5-chain tx USD cost estimator & 5-chain ERC-20 balance scanner: [**gaspulse.psyverse.fun**](https://gaspulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/gaspulse-x402)
