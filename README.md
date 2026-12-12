@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-40-Kit Bundle — **$59 USDC** (Save $901 vs $960 Separate)
+## 🎁 Sovereign AI Builder All-41-Kit Bundle — **$59 USDC** (Save $920 vs $979 Separate)
 
-Instead of paying $960 across forty separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 40 production kits in one instant ZIP download**:
+Instead of paying $979 across forty-one separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 41 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **ContextDiet x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key JSON columnar hoister, 3-gram RAG/log deduplicator & SSRF-guarded HTML-to-Markdown/BM25 distiller: [**diet.psyverse.fun**](https://diet.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/contextdiet-x402)
 - **ArxivPulse x402 (`$19 Kit` / `$0.003–$0.004` x402)** — Zero-API-key ArXiv Atom search, BibTeX/RIS/APA/Obsidian compiler, sentence-aligned RAG chunker & topic briefings: [**arxiv.psyverse.fun**](https://arxiv.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/arxivpulse-x402)
 - **ConsentPulse x402 (`$19 Kit` / `$0.003–$0.005` x402)** — Zero-API-key website tracking pixel inventory, pre-consent cookie leak detector & Google Consent Mode v2 auditor: [**consent.psyverse.fun**](https://consent.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/consentpulse-x402)
 - **ReceiptProof x402 (`$19 Kit` / `$0.002–$0.005` x402)** — Zero-API-key 5-chain USDC/USDT Transfer log verifier, batch escrow reconciliation & tx finality oracle: [**receipt.psyverse.fun**](https://receipt.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/receiptproof-x402)
