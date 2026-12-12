@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-43-Kit Bundle — **$59 USDC** (Save $958 vs $1,017 Separate)
+## 🎁 Sovereign AI Builder All-44-Kit Bundle — **$59 USDC** (Save $977 vs $1,036 Separate)
 
-Instead of paying $1,017 across forty-three separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 43 production kits in one instant ZIP download**:
+Instead of paying $1,036 across forty-four separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 44 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **SolPulse x402 (`$19 Kit` / `$0.002` x402)** — Zero-API-key Solana priority-fee percentiles (`p25/p50/p75/p90`), Jito bundle tip floor, tx balance-delta inspector & SPL/Token-2022 mint rug audit: [**solpulse.psyverse.fun**](https://solpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/solpulse-x402)
 - **GasPulse x402 (`$19 Kit` / `$0.001–$0.002` x402)** — Zero-API-key Base L2 & EVM EIP-1559 fee percentiles (`p25/p50/p75/p90`), 5-chain tx USD cost estimator & 5-chain ERC-20 balance scanner: [**gaspulse.psyverse.fun**](https://gaspulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/gaspulse-x402)
 - **CanaryHook x402 (`$19 Kit` / `$0.001–$0.004` x402)** — Zero-param `$0.001` Base USDC settlement canary, Stripe/GitHub/Slack/Svix webhook HMAC verifier & GitHub supply-chain honeypot scanner: [**canary.psyverse.fun**](https://canary.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/canaryhook-x402)
 - **ContextDiet x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key JSON columnar hoister, 3-gram RAG/log deduplicator & SSRF-guarded HTML-to-Markdown/BM25 distiller: [**diet.psyverse.fun**](https://diet.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/contextdiet-x402)
