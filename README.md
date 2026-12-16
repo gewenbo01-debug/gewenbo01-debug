@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-53-Kit Bundle — **$59 USDC** (Save $1,148 vs $1,207 Separate)
+## 🎁 Sovereign AI Builder All-54-Kit Bundle — **$59 USDC** (Save $1,167 vs $1,226 Separate)
 
-Instead of paying $1,207 across 53 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 53 production kits in one instant ZIP download**:
+Instead of paying $1,226 across 54 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 54 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **SolSwap x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key Solana Jupiter v1 multi-AMM swap quote, non-custodial unsigned `VersionedTransaction` builder & 1x/5x/20x slippage + RugCheck guard: [**solswap.psyverse.fun**](https://solswap.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/solswap-x402)
 - **ModelPulse x402 (`$19 Kit` / `$0.003–$0.005` x402)** — Zero-API-key HuggingFace safetensors/pickle & commercial license audit, 1x–8x GPU VRAM cluster sizing & live OpenRouter monthly break-even oracle: [**modelpulse.psyverse.fun**](https://modelpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/modelpulse-x402)
 - **SanctionPulse x402 (`$19 Kit` / `$0.005–$0.01` x402)** — Zero-API-key US Treasury OFAC SDN crypto wallet & fuzzy entity screening, 25-target batch AML check & SHA-256 pre-transfer attestation (40x cheaper than $0.20 OFAC APIs): [**sanctionpulse.psyverse.fun**](https://sanctionpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/sanctionpulse-x402)
 - **BridgePulse x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key cross-chain bridge quote & unsigned calldata aggregator (Relay, deBridge DLN, LI.FI), 477-asset DefiLlama stablecoin depeg radar & yield break-even oracle: [**bridgepulse.psyverse.fun**](https://bridgepulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/bridgepulse-x402)
