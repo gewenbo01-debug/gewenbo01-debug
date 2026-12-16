@@ -4,12 +4,17 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-54-Kit Bundle — **$59 USDC** (Save $1,167 vs $1,226 Separate)
+## 🎁 Sovereign AI Builder All-59-Kit Bundle — **$59 USDC** (Save $1,262 vs $1,321 Separate)
 
-Instead of paying $1,226 across 54 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 54 production kits in one instant ZIP download**:
+Instead of paying $1,321 across 59 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 59 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **WhalePulse x402 ( /  x402)** — Zero-API-key Polymarket Data API v2 smart-money PnL leaderboard, open/closed position HHI dossier & multi-whale copy-trade consensus: [**whalepulse.psyverse.fun**](https://whalepulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/whalepulse-x402)
+- **SearchPulse x402 ( /  x402)** — Zero-API-key, zero-bloat web news search, multi-source tech news pulse & StackOverflow/GitHub dev Q&A: [**searchpulse.psyverse.fun**](https://searchpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/searchpulse-x402)
+- **TonPulse x402 ( /  x402)** — Zero-API-key TON DEX Ston.fi/DeDust swap quotes, Jetton mint/admin rug audit & wallet scam-token filter: [**tonpulse.psyverse.fun**](https://tonpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/tonpulse-x402)
+- **AppStorePulse x402 ( /  x402)** — Zero-API-key Apple App Store lookup, ASO SERP saturation ranker & 1–2★ review pain-point miner: [**appstore.psyverse.fun**](https://appstore.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/appstorepulse-x402)
+- **A2APulse x402 ( /  x402)** — Zero-API-key Google A2A Agent Card, MCP Server Card & x402  wallet spoofing observatory: [**a2apulse.psyverse.fun**](https://a2apulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/a2apulse-x402)
 - **SolSwap x402 (`$19 Kit` / `$0.002–$0.004` x402)** — Zero-API-key Solana Jupiter v1 multi-AMM swap quote, non-custodial unsigned `VersionedTransaction` builder & 1x/5x/20x slippage + RugCheck guard: [**solswap.psyverse.fun**](https://solswap.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/solswap-x402)
 - **ModelPulse x402 (`$19 Kit` / `$0.003–$0.005` x402)** — Zero-API-key HuggingFace safetensors/pickle & commercial license audit, 1x–8x GPU VRAM cluster sizing & live OpenRouter monthly break-even oracle: [**modelpulse.psyverse.fun**](https://modelpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/modelpulse-x402)
 - **SanctionPulse x402 (`$19 Kit` / `$0.005–$0.01` x402)** — Zero-API-key US Treasury OFAC SDN crypto wallet & fuzzy entity screening, 25-target batch AML check & SHA-256 pre-transfer attestation (40x cheaper than $0.20 OFAC APIs): [**sanctionpulse.psyverse.fun**](https://sanctionpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/sanctionpulse-x402)
