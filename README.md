@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-61-Kit Bundle — **$59 USDC** (Save $1,300 vs $1,359 Separate)
+## 🎁 Sovereign AI Builder All-62-Kit Bundle — **$59 USDC** (Save $1,319 vs $1,378 Separate)
 
-Instead of paying $1,359 across 61 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 61 production kits in one instant ZIP download**:
+Instead of paying $1,378 across 62 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 62 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **WeatherPulse x402 (`$19 Kit` / `$0.002–$0.003` x402)** — Zero-API-key Open-Meteo global weather forecast, EPA US/EU AQI, UV index, 1-year historical climate anomaly & 0–100 trip risk: [**weather.psyverse.fun**](https://weather.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/weatherpulse-x402)
 - **HazardPulse x402 (`$19 Kit` / `$0.002–$0.003` x402)** — Zero-API-key USGS earthquake catalog, NASA EONET natural disasters, NOAA extreme weather alerts & 0–100 geo-radius supply-chain risk: [**hazard.psyverse.fun**](https://hazard.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/hazardpulse-x402)
 - **FundPulse x402 (`$19 Kit` / `$0.01–$0.02` x402)** — Zero-API-key SEC EDGAR Form 13F-HR institutional whale holdings, QoQ share deltas & multi-fund crowding consensus: [**fundpulse.psyverse.fun**](https://fundpulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/fundpulse-x402)
 - **WhalePulse x402 (`$19 Kit` / `$0.01–$0.02` x402)** — Zero-API-key Polymarket Data API v2 smart-money PnL leaderboard, open/closed position HHI dossier & multi-whale copy-trade consensus: [**whalepulse.psyverse.fun**](https://whalepulse.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/whalepulse-x402)
