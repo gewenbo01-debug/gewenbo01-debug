@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-73-Kit Bundle — **$59 USDC** (Save $1,528 vs $1,587 Separate)
+## 🎁 Sovereign AI Builder All-74-Kit Bundle — **$59 USDC** (Save $1,547 vs $1,606 Separate)
 
-Instead of paying $1,587 across 73 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 73 production kits in one instant ZIP download**:
+Instead of paying $1,606 across 74 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 74 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[SprintPulse x402](https://github.com/gewenbo01-debug/sprintpulse-x402)** ([sprint.psyverse.fun](https://sprint.psyverse.fun)) — Zero-dependency Sprint Velocity forecasting, DORA Cycle-Time percentiles (`p50/p75/p90`), DAG cycle & critical-path blocker scoring + load-balanced ticket assignment via Base USDC x402 (`$0.002–$0.003`) & Streamable HTTP/stdio MCP + `$19` Sprint Ops Kit.
 - **[DocPulse x402](https://github.com/gewenbo01-debug/docpulse-x402)** ([doc.psyverse.fun](https://doc.psyverse.fun)) — Zero-dependency pure-Node DOCX/XLSX table extraction to JSON/CSV/Markdown, PDF AcroForm field inspection & malformed PDF XRef repair + text recovery via Base USDC x402 (`$0.002–$0.003`) & Streamable HTTP/stdio MCP + `$19` Document Kit.
 - **[TariffPulse x402](https://github.com/gewenbo01-debug/tariffpulse-x402)** ([tariff.psyverse.fun](https://tariff.psyverse.fun)) — Zero-API-key USITC HTS tariff lookup with 8-digit rate inheritance, FTA & MPF/HMF duty calculator, 22-country de minimis & multi-SKU landed cost allocation via Base USDC x402 (`$0.002–$0.005`) & Streamable HTTP/stdio MCP + `$19` Customs Kit.
 - **[CVEPulse x402](https://github.com/gewenbo01-debug/cvepulse-x402)** ([cve.psyverse.fun](https://cve.psyverse.fun)) — Zero-API-key CISA KEV active exploitation, FIRST EPSS 30-day exploit probability, NVD CVSS & OSV patch triage via Base USDC x402 (`zsh.002–$0.004`) & Streamable HTTP/stdio MCP + `$19` SecOps Kit.
