@@ -4,12 +4,15 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-67-Kit Bundle — **$59 USDC** (Save $1,414 vs $1,473 Separate)
+## 🎁 Sovereign AI Builder All-70-Kit Bundle — **$59 USDC** (Save $1,471 vs $1,530 Separate)
 
-Instead of paying $1,473 across 67 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 67 production kits in one instant ZIP download**:
+Instead of paying $1,530 across 70 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 70 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[VatPulse x402](https://github.com/gewenbo01-debug/vatpulse-x402)** ([vat.psyverse.fun](https://vat.psyverse.fun)) — Zero-API-key European Commission VIES live EU VAT verification, ISO 13616 IBAN/BIC/SEPA validator & ECB daily EuroFX B2B reverse-charge compliance via Base USDC x402 (`$0.002–$0.005`) & Streamable HTTP/stdio MCP + `$19` Compliance Kit.
+- **[KalshiPulse x402](https://github.com/gewenbo01-debug/kalshipulse-x402)** ([kalshi.psyverse.fun](https://kalshi.psyverse.fun)) — Zero-API-key CFTC Kalshi prediction markets, binary L2 orderbook VWAP slippage & cross-venue Polymarket arb radar via Base USDC x402 (`$0.002–$0.005`) & MCP + `$19` Quant Kit.
+- **[GovPulse x402](https://github.com/gewenbo01-debug/govpulse-x402)** ([gov.psyverse.fun](https://gov.psyverse.fun)) — Zero-API-key USASpending.gov v2 federal contract awards, 12-char SAM UEI contractor dossiers & Federal Register v1 regulatory radar via Base USDC x402 (`$0.002–$0.003`) & MCP + `$19` GovCon Kit.
 - **[MedPulse x402](https://github.com/gewenbo01-debug/medpulse-x402)** ([med.psyverse.fun](https://med.psyverse.fun)) — Zero-API-key US CMS NPPES v2.1 NPI provider & dental lookup (+ Luhn 80840 check), OpenFDA drug SPL labels/Class I-III recalls/FAERS adverse events & NIH ClinicalTrials.gov v2 pipeline via Base USDC x402 (`$0.002–$0.003`) & Streamable HTTP/stdio MCP + `$19` Data Kit.
 - **[ChinaPulse x402](https://github.com/gewenbo01-debug/chinapulse-x402)** ([china.psyverse.fun](https://china.psyverse.fun)) — Zero-API-key China NBS macro (PMI/CPI/PPI/M2/GDP/Customs), live A-share/HKEX/ADR quotes, State Council Tiaoxiu clock & GB 32100-2015 USCC KYB (`$0.001–$0.002` Base USDC x402 + `$19` Kit)
 - **[BrasilPulse x402](https://github.com/gewenbo01-debug/brasilpulse-x402)** ([brasil.psyverse.fun](https://brasil.psyverse.fun)) — Zero-API-key Brazil CNPJ corporate due diligence (BrasilAPI + ReceitaWS failover), CEP/IBGE + Mercosul NCM lookup & Selic/CDI/ISPB Pix banks (`$0.001–$0.002` Base USDC x402 + `$19` Kit)
