@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-65-Kit Bundle — **$59 USDC** (Save $1,376 vs $1,435 Separate)
+## 🎁 Sovereign AI Builder All-66-Kit Bundle — **$59 USDC** (Save $1,395 vs $1,454 Separate)
 
-Instead of paying $1,435 across 65 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 65 production kits in one instant ZIP download**:
+Instead of paying $1,454 across 66 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 66 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[ChinaPulse x402](https://github.com/gewenbo01-debug/chinapulse-x402)** ([china.psyverse.fun](https://china.psyverse.fun)) — Zero-API-key China NBS macro (PMI/CPI/PPI/M2/GDP/Customs), live A-share/HKEX/ADR quotes, State Council Tiaoxiu clock & GB 32100-2015 USCC KYB (`$0.001–$0.002` Base USDC x402 + `$19` Kit)
 - **[BrasilPulse x402](https://github.com/gewenbo01-debug/brasilpulse-x402)** ([brasil.psyverse.fun](https://brasil.psyverse.fun)) — Zero-API-key Brazil CNPJ corporate due diligence (BrasilAPI + ReceitaWS failover), CEP/IBGE + Mercosul NCM lookup & Selic/CDI/ISPB Pix banks (`$0.001–$0.002` Base USDC x402 + `$19` Kit)
 - **[FxPulse x402](https://github.com/gewenbo01-debug/fxpulse-x402)** ([fx.psyverse.fun](https://fx.psyverse.fun)) — Zero-API-key ECB & 200+ currency FX converter, ISO 4217 minor-unit rounding, 30d realized volatility & US Treasury yields/reporting FX (`$0.001–$0.002` Base USDC x402 + `$19` Kit)
 - **CalendarPulse x402 (`$19 Kit` / `$0.001–$0.002` x402)** — Zero-API-key 110+ country bank & public holidays (Nager.Date v3), T+1/T+2 settlement business-day solver & DST-safe global market hours: [**calendar.psyverse.fun**](https://calendar.psyverse.fun) · [Repo](https://github.com/gewenbo01-debug/calendarpulse-x402)
