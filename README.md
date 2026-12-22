@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-76-Kit Bundle — **$59 USDC** (Save $1,585 vs $1,644 Separate)
+## 🎁 Sovereign AI Builder All-77-Kit Bundle — **$59 USDC** (Save $1,604 vs $1,663 Separate)
 
-Instead of paying $1,625 across 76 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 76 production kits in one instant ZIP download**:
+Instead of paying $1,663 across 77 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 77 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[ReplayPulse x402](https://github.com/gewenbo01-debug/replaypulse-x402)** ([replay.psyverse.fun](https://replay.psyverse.fun)) — Zero-dependency deterministic workflow retry & replay trace auditor: catch duplicate side-effects, missing required effects, input hash drift & insufficient observed runs (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Idempotency Kit.
 - **[BaseSignal x402](https://github.com/gewenbo01-debug/basesignal-x402)** ([basesignal.psyverse.fun](https://basesignal.psyverse.fun)) — Zero-API-key live Base DeFi signals (ETH, ONDO, KAITO, DEGEN, AERO, VIRTUAL), Circle Base USDC `eth_getLogs` whale transfer flow & pre-payment Base USDC receiver audit via x402 (`$0.002` Base USDC) & Streamable HTTP/stdio MCP + `$19` DeFi Kit.
 - **[StatementPulse x402](https://github.com/gewenbo01-debug/statementpulse-x402)** ([statement.psyverse.fun](https://statement.psyverse.fun)) — Zero-dependency CSV, OFX, QBO, QIF, SWIFT MT940 & ISO 20022 camt.053 bank statement normalizer, 3-pass invoice/Stripe payout reconciler & balanced double-entry / OFX v2 / QBO exporter via Base USDC x402 (`$0.002–$0.003`) & Streamable HTTP/stdio MCP + `$19` Ledger Kit.
 - **[SprintPulse x402](https://github.com/gewenbo01-debug/sprintpulse-x402)** ([sprint.psyverse.fun](https://sprint.psyverse.fun)) — Zero-dependency Sprint Velocity forecasting, DORA Cycle-Time percentiles (`p50/p75/p90`), DAG cycle & critical-path blocker scoring + load-balanced ticket assignment via Base USDC x402 (`$0.002–$0.003`) & Streamable HTTP/stdio MCP + `$19` Sprint Ops Kit.
