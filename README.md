@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-80-Kit Bundle — **$59 USDC** (Save $1,661 vs $1,720 Separate)
+## 🎁 Sovereign AI Builder All-81-Kit Bundle — **$59 USDC** (Save $1,680 vs $1,739 Separate)
 
-Instead of paying $1,720 across 80 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 80 production kits in one instant ZIP download**:
+Instead of paying $1,739 across 81 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 81 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[BashGuard x402](https://github.com/gewenbo01-debug/bashguard-x402)** ([bashguard.psyverse.fun](https://bashguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms coding-agent Bash firewall, Base64/`$IFS`/quote de-obfuscator, `~/.ssh`/`~/.aws`/`.env` exfiltration blocker & Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Policy & Hook Kit.
 - **[TLSGuard x402](https://github.com/gewenbo01-debug/tlsguard-x402)** ([tlsguard.psyverse.fun](https://tlsguard.psyverse.fun)) — Zero-dependency deterministic X.509 PEM certificate, Node/Python/Go/Nginx/Caddy TLS verification bypass & SSRF-safe live TLS handshake, HSTS & DNS CAA auditor (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Hardening Kit.
 - **[CronGuard x402](https://github.com/gewenbo01-debug/cronguard-x402)** ([cronguard.psyverse.fun](https://cronguard.psyverse.fun)) — Zero-dependency deterministic Linux/macOS/CI persistence & anacron/cron/systemd/launchd backdoor auditor catching `curl|sh`, `LD_PRELOAD`, reverse shells & `/dev/shm` implants (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Hardening Kit.
 - **[TruncGuard x402](https://github.com/gewenbo01-debug/truncguard-x402)** ([truncguard.psyverse.fun](https://truncguard.psyverse.fun)) — Zero-dependency deterministic LLM silent-truncation & data-integrity auditor: catch dropped FASTA protein sequences, truncated SFT JSONL rows, missing JSON keys & lazy `// ... rest unchanged` code edits (`$0.002–$0.005` Base USDC) & Streamable HTTP/stdio MCP + `$19` CI & SDK Kit.
