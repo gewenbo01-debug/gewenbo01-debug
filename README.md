@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-83-Kit Bundle — **$59 USDC** (Save $1,718 vs $1,777 Separate)
+## 🎁 Sovereign AI Builder All-84-Kit Bundle — **$59 USDC** (Save $1,737 vs $1,796 Separate)
 
-Instead of paying $1,777 across 83 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 83 production kits in one instant ZIP download**:
+Instead of paying $1,796 across 84 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 84 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[DockerGuard x402](https://github.com/gewenbo01-debug/dockerguard-x402)** ([dockerguard.psyverse.fun](https://dockerguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms `Dockerfile`, `docker-compose.yml` & `.dockerignore` supply-chain, OCI layer-secret & container-escape firewall + Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Container Hardening Kit.
 - **[SQLGuard x402](https://github.com/gewenbo01-debug/sqlguard-x402)** ([sqlguard.psyverse.fun](https://sqlguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms coding-agent SQL firewall, Postgres zero-downtime migration lock detector, Supabase RLS auditor & Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Policy & Migration Kit.
 - **[BashGuard x402](https://github.com/gewenbo01-debug/bashguard-x402)** ([bashguard.psyverse.fun](https://bashguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms coding-agent Bash firewall, Base64/`$IFS`/quote de-obfuscator, `~/.ssh`/`~/.aws`/`.env` exfiltration blocker & Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Policy & Hook Kit.
 - **[TLSGuard x402](https://github.com/gewenbo01-debug/tlsguard-x402)** ([tlsguard.psyverse.fun](https://tlsguard.psyverse.fun)) — Zero-dependency deterministic X.509 PEM certificate, Node/Python/Go/Nginx/Caddy TLS verification bypass & SSRF-safe live TLS handshake, HSTS & DNS CAA auditor (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Hardening Kit.
