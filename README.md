@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-93-Kit Bundle — **$59 USDC** (Save $1,908 vs $1,967 Separate)
+## 🎁 Sovereign AI Builder All-94-Kit Bundle — **$59 USDC** (Save $1,927 vs $1,986 Separate)
 
-Instead of paying $1,948 across 93 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 93 production kits in one instant ZIP download**:
+Instead of paying $1,986 across 94 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 94 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[BrowserGuard x402](https://github.com/gewenbo01-debug/browserguard-x402)** ([browserguard.psyverse.fun](https://browserguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms AI Browser-Use, Playwright, Puppeteer & CDP security firewall catching `0.0.0.0:9222` debugging exposure, `file://`/IMDS SSRF, shared cookie profile leaks & hidden DOM/ARIA indirect prompt injection (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Browser Security Kit.
 - **[WebhookGuard x402](https://github.com/gewenbo01-debug/webhookguard-x402)** ([webhookguard.psyverse.fun](https://webhookguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms Stripe/GitHub/Svix Webhook & Payment Callback security firewall catching forged signatures, `===` timing attacks, raw-body loss, replay double-credits & outbound SSRF (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Webhook Security Kit.
 - **[RAGGuard x402](https://github.com/gewenbo01-debug/ragguard-x402)** ([ragguard.psyverse.fun](https://ragguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms RAG & Vector DB security firewall catching missing Pinecone/Qdrant/pgvector tenant isolation, hidden CSS/zero-width prompt injection & pre-embedding PII (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` RAG & Vector Isolation Kit.
 - **[GraphGuard x402](https://github.com/gewenbo01-debug/graphguard-x402)** ([graphguard.psyverse.fun](https://graphguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms GraphQL, Apollo & Yoga security firewall catching circular query-depth DoS, alias/batching amplification, production introspection & unguarded admin mutations (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` GraphQL & BOLA Kit.
