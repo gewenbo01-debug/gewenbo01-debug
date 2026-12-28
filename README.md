@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-96-Kit Bundle — **$59 USDC** (Save $1,965 vs $2,024 Separate)
+## 🎁 Sovereign AI Builder All-97-Kit Bundle — **$59 USDC** (Save $1,984 vs $2,043 Separate)
 
-Instead of paying $2,024 across 96 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 96 production kits in one instant ZIP download**:
+Instead of paying $2,043 across 97 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 96 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[LogGuard x402](https://github.com/gewenbo01-debug/logguard-x402)** ([logguard.psyverse.fun](https://logguard.psyverse.fun)): Deterministic sub-5ms Observability, OTel & LLM Trace PII/Secret Redaction Firewall catching Bearer JWTs, `sk-`/`AKIA`/`ghp_` keys, Luhn cards, CRLF forging & ANSI escapes (`$0.002–$0.003` Base USDC + `$19` Kit)
 - **[SandboxGuard x402](https://github.com/gewenbo01-debug/sandboxguard-x402)** ([sandboxguard.psyverse.fun](https://sandboxguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms AI Code-Execution & Agent Sandbox Escape Firewall catching Node `vm2` prototype breakouts, Python `__subclasses__` RCE, `/var/run/docker.sock` mounts, `169.254.169.254` SSRF & fork bombs (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Sandbox Escape Kit.
 - **[MemoryGuard x402](https://github.com/gewenbo01-debug/memoryguard-x402)** ([memoryguard.psyverse.fun](https://memoryguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms AI Agent Persistent Memory Firewall catching `MEMORY.md` sleeper prompts, Plane-14 Unicode tags, plaintext keys/seeds & Mem0/Zep cross-tenant leaks (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Memory Security Kit.
 - **[BrowserGuard x402](https://github.com/gewenbo01-debug/browserguard-x402)** ([browserguard.psyverse.fun](https://browserguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms AI Browser-Use, Playwright, Puppeteer & CDP security firewall catching `0.0.0.0:9222` debugging exposure, `file://`/IMDS SSRF, shared cookie profile leaks & hidden DOM/ARIA indirect prompt injection (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Browser Security Kit.
