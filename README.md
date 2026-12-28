@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-89-Kit Bundle — **$59 USDC** (Save $1,832 vs $1,891 Separate)
+## 🎁 Sovereign AI Builder All-90-Kit Bundle — **$59 USDC** (Save $1,851 vs $1,910 Separate)
 
-Instead of paying $1,891 across 89 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 89 production kits in one instant ZIP download**:
+Instead of paying $1,910 across 90 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 90 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[SpendGuard x402](https://github.com/gewenbo01-debug/spendguard-x402)** ([spendguard.psyverse.fun](https://spendguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms AI Agent Wallet, x402 Budget, EIP-3009 `validBefore`/nonce, ERC-20 `MAX_UINT256` allowance & 402 retry-loop policy firewall (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Wallet & x402 Policy Kit.
 - **[EdgeGuard x402](https://github.com/gewenbo01-debug/edgeguard-x402)** ([edgeguard.psyverse.fun](https://edgeguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms NGINX, Caddyfile, `vercel.json` & `netlify.toml` security firewall catching off-by-slash `alias` path traversal, dynamic `proxy_pass` SSRF, wildcard+credentials CORS, exposed `.git/.env` & unsafe CSP (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Proxy & CORS/CSP Kit.
 - **[OpenAPIGuard x402](https://github.com/gewenbo01-debug/openapiguard-x402)** ([openapiguard.psyverse.fun](https://openapiguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms OpenAPI 3.0/3.1 & Swagger AI-agent readiness, x402 Bazaar schema & OWASP API security firewall catching SSRF servers, query API keys, missing `operationId`, unbounded objects & broken `$ref`s + Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` OpenAPI & x402 Kit.
 - **[AuthGuard x402](https://github.com/gewenbo01-debug/authguard-x402)** ([authguard.psyverse.fun](https://authguard.psyverse.fun)) — Zero-dependency deterministic sub-5ms JWT (`alg:none`/weak secret), OAuth2/OIDC (PKCE/state/open-redirect), Cookie (`HttpOnly`/`SameSite`) & CORS credentials firewall + Claude Code `PreToolUse` gate (`$0.002–$0.003` Base USDC) & Streamable HTTP/stdio MCP + `$19` Auth Kit.
