@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-100-Kit Bundle — **$59 USDC** (Save $2,041 vs $2,100 Separate)
+## 🎁 Sovereign AI Builder All-101-Kit Bundle — **$59 USDC** (Save $2,060 vs $2,119 Separate)
 
-Instead of paying $2,100 across 100 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 100 production kits in one instant ZIP download**:
+Instead of paying $2,119 across 101 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 101 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[EnvGuard x402](https://github.com/gewenbo01-debug/envguard-x402)** ([envguard.psyverse.fun](https://envguard.psyverse.fun)): Deterministic sub-5ms `.env`, `NEXT_PUBLIC_`/`VITE_` Client-Bundle Secret Leak, Fallback Key, `.gitignore`, Dockerfile ARG & Env-Schema Drift Firewall (`$0.002–$0.003` Base USDC + `$19` Kit · `npx -y github:gewenbo01-debug/envguard-x402 --audit --sample`)
 - **[EvalGate x402](https://github.com/gewenbo01-debug/evalgate-x402)** ([evalgate.psyverse.fun](https://evalgate.psyverse.fun)): Deterministic sub-5ms AI Output, JSON Schema, Slopsquatting & Model-Migration Regression Gate catching broken JSON, hallucinated npm/pip packages, fake CVEs & prompt leaks (`$0.002–$0.003` Base USDC + `$19` Kit · `npx -y github:gewenbo01-debug/evalgate-x402 --check --sample`)
 - **[DiffGuard x402](https://github.com/gewenbo01-debug/diffguard-x402)** ([diffguard.psyverse.fun](https://diffguard.psyverse.fun)): Deterministic sub-5ms Git Diff, AI Coding Agent Patch & PR Security Firewall catching leaked .env/API keys, DROP TABLE, TLS/CORS downgrades, test.skip tampering & lockfile hijacks (`$0.002–$0.003` Base USDC + `$19` Kit · `npx -y github:gewenbo01-debug/diffguard-x402 --git`)
 - **[UploadGuard x402](https://github.com/gewenbo01-debug/uploadguard-x402)** ([uploadguard.psyverse.fun](https://uploadguard.psyverse.fun)): Deterministic sub-5ms File Upload, S3/R2 Presigned URL, SVG XSS, Zip-Slip & Polyglot Magic-Byte Firewall (`$0.002–$0.003` Base USDC + `$19` Kit)
