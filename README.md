@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-103-Kit Bundle — **$59 USDC** (Save $2,098 vs $2,157 Separate)
+## 🎁 Sovereign AI Builder All-104-Kit Bundle — **$59 USDC** (Save $2,117 vs $2,176 Separate)
 
-Instead of paying $2,157 across 103 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 102 production kits in one instant ZIP download**:
+Instead of paying $2,176 across 104 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 104 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- **[AuditMint x402](https://github.com/gewenbo01-debug/auditmint-x402)** ([auditmint.psyverse.fun](https://auditmint.psyverse.fun)): Zero-DB tamper-evident SHA-256 hash-chained & Ed25519-signed SOC2 audit ledger, Merkle verifier, WorkOS TCO calculator & 10-rule CI gate (`$0.002–$0.003 Base USDC` / `$19 MIT Kit`).
 - **[FlagMint x402](https://github.com/gewenbo01-debug/flagmint-x402)** ([flagmint.psyverse.fun](https://flagmint.psyverse.fun)): Zero-DB Ed25519 signed feature flags, SHA-256 sticky bucketing (<0.2ms), LaunchDarkly TCO calculator & 10-rule CI gate (`$0.002–$0.003 Base USDC` / `$19 MIT Kit`).
 - **[LicenseMint x402](https://github.com/gewenbo01-debug/licensemint-x402)** ([licensemint.psyverse.fun](https://licensemint.psyverse.fun)): Zero-DB Ed25519 offline-verifiable license key mint, `<1ms` verifier, Gumroad/Keygen fee calculator & 10-rule licensing firewall (`$0.002–$0.003` Base USDC + `$19` Kit · `npx -y github:gewenbo01-debug/licensemint-x402 --mint --sample`)
 - **[EnvGuard x402](https://github.com/gewenbo01-debug/envguard-x402)** ([envguard.psyverse.fun](https://envguard.psyverse.fun)): Deterministic sub-5ms `.env`, `NEXT_PUBLIC_`/`VITE_` Client-Bundle Secret Leak, Fallback Key, `.gitignore`, Dockerfile ARG & Env-Schema Drift Firewall (`$0.002–$0.003` Base USDC + `$19` Kit · `npx -y github:gewenbo01-debug/envguard-x402 --audit --sample`)
