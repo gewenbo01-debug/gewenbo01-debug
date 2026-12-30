@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-114-Kit Bundle — **$59 USDC** (Save $2,307 vs $2,366 Separate)
+## 🎁 Sovereign AI Builder All-115-Kit Bundle — **$59 USDC** (Save $2,326 vs $2,385 Separate)
 
-Instead of paying $2,366 across 114 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 114 production kits in one instant ZIP download**:
+Instead of paying $2,385 across 115 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 115 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- ⚡ **[StreamGuard x402](https://streamguard.psyverse.fun)** (`streamguard-x402`) — Zero-dependency SSE, AI token-streaming & WebSocket resilience firewall, SSRF-safe live header buffering probe & AbortController synthesizer (`zsh.002–zsh.003` Base USDC / MCP / `` Kit)
 - 🛡️ **[TccGuard x402](https://tccguard.psyverse.fun)** (`tccguard-x402`) — Zero-network macOS TCC Full Disk Access, Entitlements, Electron & LaunchAgents firewall + Apple `sandbox-exec` Seatbelt generator & Jamf/Kandji TCO calculator (`$0.002–$0.003` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[RscGuard x402](https://rscguard.psyverse.fun)** (`rscguard-x402`) — Zero-AST Next.js App Router, React Server Components & Server Actions leak/auth/SSRF firewall, `withServerAuth` + DTO synthesizer & Snyk/Aikido TCO gate (`$0.002–$0.003` Base USDC / MCP / `$19` Kit)
 - ⚡ **[MigrateMint x402](https://migratemint.psyverse.fun)** (`migratemint-x402`) — Zero-DB Postgres, Prisma, Drizzle & Supabase zero-downtime SQL migration lock auditor, 3-phase expand-contract rewriter & Bytebase/Atlas TCO gate (`$0.002–$0.003` Base USDC / MCP / `$19` Kit)
