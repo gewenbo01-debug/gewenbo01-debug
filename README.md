@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-107-Kit Bundle — **$59 USDC** (Save $2,174 vs $2,233 Separate)
+## 🎁 Sovereign AI Builder All-108-Kit Bundle — **$59 USDC** (Save $2,193 vs $2,252 Separate)
 
-Instead of paying $2,233 across 106 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 106 production kits in one instant ZIP download**:
+Instead of paying $2,252 across 108 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 108 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- 🛡️ **[KernelGuard x402](https://kernelguard.psyverse.fun)** (`kernelguard-x402`) — Zero-DB 10-rule Linux `glibc` (`CVE-2026-136270`) & `ConfusedTCP` (`CVE-2026-157840`) exposure scanner, `Dockerfile`/`sysctl` CI gate & zero-downtime mitigation generator (`$0.002` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[StageGuard x402](https://stageguard.psyverse.fun)** (`stageguard-x402`) — Zero-DB 10-rule staging exfiltration firewall, referential-safe HMAC PII/secret anonymizer & HAR/preview CI gate (`$0.002` Base USDC / MCP / `$19` Kit)
 - **[CacheMint x402](https://github.com/gewenbo01-debug/cachemint-x402)** ([cachemint.psyverse.fun](https://cachemint.psyverse.fun)): Deterministic LLM prompt-prefix canonicalizer (Anthropic 90% / DeepSeek 98% cache discounts), SHA-256 agent loop breaker & 10-rule CI gate (`$0.002–$0.003 Base USDC` / `$19 MIT Kit`).
 - **[QuotaMint x402](https://github.com/gewenbo01-debug/quotamint-x402)** ([quotamint.psyverse.fun](https://quotamint.psyverse.fun)): Zero-DB Ed25519-signed API capability keys (`QM1`), stateless edge rate-limit & LLM USD budget metering, Unkey/Stigg/Lago TCO calculator & 10-rule CI gate (`$0.002–$0.003 Base USDC` / `$19 MIT Kit`).
