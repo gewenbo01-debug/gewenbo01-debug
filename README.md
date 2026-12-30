@@ -4,12 +4,13 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-109-Kit Bundle — **$59 USDC** (Save $2,212 vs $2,271 Separate)
+## 🎁 Sovereign AI Builder All-110-Kit Bundle — **$59 USDC** (Save $2,231 vs $2,290 Separate)
 
-Instead of paying $2,271 across 109 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 109 production kits in one instant ZIP download**:
+Instead of paying $2,290 across 110 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 110 production kits in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
+- ⚡ **[PlanMint x402](https://planmint.psyverse.fun)** (`planmint-x402`) — Zero-DB Postgres & Supabase `EXPLAIN (ANALYZE, BUFFERS)` JSON/text bottleneck parser, `CREATE INDEX CONCURRENTLY` DDL synthesizer & `pganalyze` ($149/mo) TCO alternative (`$0.002–$0.003` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[RLSGuard x402](https://rlsguard.psyverse.fun)** (`rlsguard-x402`) — Zero-DB 10-rule Postgres & Supabase Row-Level Security (RLS), `SECURITY DEFINER` RPC & multi-tenant policy firewall, SQL hardener & CI gate (`$0.002–$0.003` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[KernelGuard x402](https://kernelguard.psyverse.fun)** (`kernelguard-x402`) — Zero-DB 10-rule Linux `glibc` (`CVE-2026-136270`) & `ConfusedTCP` (`CVE-2026-157840`) exposure scanner, `Dockerfile`/`sysctl` CI gate & zero-downtime mitigation generator (`$0.002` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[StageGuard x402](https://stageguard.psyverse.fun)** (`stageguard-x402`) — Zero-DB 10-rule staging exfiltration firewall, referential-safe HMAC PII/secret anonymizer & HAR/preview CI gate (`$0.002` Base USDC / MCP / `$19` Kit)
