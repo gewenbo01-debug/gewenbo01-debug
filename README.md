@@ -4,13 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-119-Kit Bundle — **$59 USDC** (Save $2,402 vs $2,461 Separate)
+## 🎁 Sovereign AI Builder All-120-Kit Bundle — **$59 USDC** (Save $2,421 vs $2,480 Separate)
 
-Instead of paying $2,461 across 119 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 119 production kits + 121 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,480 across 120 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 120 production kits + 122 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 | [TermGuard x402](https://termguard.psyverse.fun) | Terminal fingerprinting (`DA1`/`XTVERSION`/`OSC 10-12`), `OSC 52`/`8` & SSH `SendEnv` firewall | `$0.002–$0.003` / `$19 Kit` | [`/mcp`](https://termguard.psyverse.fun/mcp) |
+- 🛡️ **[TagGuard x402](https://tagguard.psyverse.fun)** (`tagguard-x402`) — Zero-dependency California AB 853 / SB 942 / SB 1000 AI image provenance (`C2PA`/`IPTC`/`XMP`) & 1px PNG/JPEG/SVG polyglot card-skimmer auditor + Sharp/FFmpeg strip detector (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[PQCGuard x402](https://pqcguard.psyverse.fun)** (`pqcguard-x402`) — Zero-dependency Post-Quantum Cryptography (`NIST IR 8547` / `CNSA 2.0`) readiness auditor, live TLS `X25519MLKEM768` hybrid KEX probe & CycloneDX 1.6 CBOM generator (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🔗 **[LinkGuard x402](https://linkguard.psyverse.fun)** (`linkguard-x402`) — Live SSRF-hardened multi-hop affiliate redirect tracer, `?ref=/utm_*` strip detector & FTC `rel=sponsored` firewall (`$0.002–$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[ZoneGuard x402](https://zoneguard.psyverse.fun)** (`zoneguard-x402`) — Live DNS dangling CNAME subdomain takeover probe (14 cloud providers), `crt.sh` CT monitor & SPF/DMARC/CAA firewall (`$0.01–$0.015` Base USDC / MCP / `$19` Kit)
