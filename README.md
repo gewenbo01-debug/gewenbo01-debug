@@ -4,13 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-121-Kit Bundle — **$59 USDC** (Save $2,440 vs $2,499 Separate)
+## 🎁 Sovereign AI Builder All-122-Kit Bundle — **$59 USDC** (Save $2,459 vs $2,518 Separate)
 
-Instead of paying $2,499 across 121 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 121 production kits + 123 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,499 across 122 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 122 production kits + 124 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 | [TermGuard x402](https://termguard.psyverse.fun) | Terminal fingerprinting (`DA1`/`XTVERSION`/`OSC 10-12`), `OSC 52`/`8` & SSH `SendEnv` firewall | `$0.002–$0.003` / `$19 Kit` | [`/mcp`](https://termguard.psyverse.fun/mcp) |
+- 🛡️ **[BeaconGuard x402](https://beaconguard.psyverse.fun)** (`beaconguard-x402`) — Zero-dependency CNAME cloaking DNS probe (`s-cdn.*`), 1x1 stealth beacon plaintext chat-title/UUID PII leak, FingerprintJS2 & Electron `Cache_Data` telemetry auditor (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🪪 **[DeskMint x402](https://deskmint.psyverse.fun)** (`deskmint-x402`) — Zero-dependency Zendesk/Intercom/Freshdesk FinOps auditor, HMAC `user_hash` impersonation guard & MIT self-hosted CeDesk migration planner (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[TagGuard x402](https://tagguard.psyverse.fun)** (`tagguard-x402`) — Zero-dependency California AB 853 / SB 942 / SB 1000 AI image provenance (`C2PA`/`IPTC`/`XMP`) & 1px PNG/JPEG/SVG polyglot card-skimmer auditor + Sharp/FFmpeg strip detector (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[PQCGuard x402](https://pqcguard.psyverse.fun)** (`pqcguard-x402`) — Zero-dependency Post-Quantum Cryptography (`NIST IR 8547` / `CNSA 2.0`) readiness auditor, live TLS `X25519MLKEM768` hybrid KEX probe & CycloneDX 1.6 CBOM generator (`$0.01` Base USDC / MCP / `$19` Kit)
