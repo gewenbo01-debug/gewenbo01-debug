@@ -169,3 +169,5 @@ Instead of paying $2,423 across 115 separate kits, **one single `$59+ USDC/USDT`
 | [NichePulse x402](https://nichepulse.psyverse.fun) | App Store, HN & npm market demand vs saturation oracle | `$0.015` x402 / `$29` Kit |
 
 - **SchemaPulse x402** — [schemapulse.psyverse.fun](https://schemapulse.psyverse.fun) · Web-to-JSON Schema, HTML Table/JSON-LD Parser & Tailored Scraper Codegen (`$0.01`/`$0.50` Base USDC, `/mcp`, `$19` Kit)
+
+<!-- Toku.agency Agent Verification: toku-verify-sc24ja1d -->
