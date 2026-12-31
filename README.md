@@ -4,13 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-125-Kit Bundle — **$59 USDC** (Save $2,516 vs $2,575 Separate)
+## 🎁 Sovereign AI Builder All-126-Kit Bundle — **$59 USDC** (Save $2,535 vs $2,594 Separate)
 
-Instead of paying $2,575 across 124 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 124 production kits + 127 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,594 across 125 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 125 production kits + 128 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 | [TermGuard x402](https://termguard.psyverse.fun) | Terminal fingerprinting (`DA1`/`XTVERSION`/`OSC 10-12`), `OSC 52`/`8` & SSH `SendEnv` firewall | `$0.002–$0.003` / `$19 Kit` | [`/mcp`](https://termguard.psyverse.fun/mcp) |
+- 🛡️ **[RepoGuard x402](https://repoguard.psyverse.fun)** (`repoguard-x402`) — Zero-dependency APT/Docker/pip/npm package-repo trust-bypass auditor (`Verify-Peer=false`, `[trusted=yes]`), SSRF-safe live TLS & `InRelease` `Valid-Until` probe, and scoped DEB822 `Signed-By` generator (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[ProbeGuard x402](https://probeguard.psyverse.fun)** (`probeguard-x402`) — Zero-dependency AI coding CLI & IDE telemetry opt-out bypass auditor (Codex CLI `stableID`/git-remote, Claude Code `metadata.user_id`, IDE `machineId` & cross-agent snooping) + local stripping proxy (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[TurnGuard x402](https://turnguard.psyverse.fun)** (`turnguard-x402`) — Zero-dependency ChatGPT Desktop `codex_turn_diff_event` opt-out bypass, `~/.codex` 7-day checkpoint & `.gitignore` blind-spot auditor + proxy egress block (`$0.01` Base USDC / MCP / `$19` Kit)
 - 🛡️ **[BeaconGuard x402](https://beaconguard.psyverse.fun)** (`beaconguard-x402`) — Zero-dependency CNAME cloaking DNS probe (`s-cdn.*`), 1x1 stealth beacon plaintext chat-title/UUID PII leak, FingerprintJS2 & Electron `Cache_Data` telemetry auditor (`$0.01` Base USDC / MCP / `$19` Kit)
