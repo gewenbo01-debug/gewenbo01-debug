@@ -4,13 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-129-Kit Bundle — **$59 USDC** (Save $2,592 vs $2,651 Separate)
+## 🎁 Sovereign AI Builder All-130-Kit Bundle — **$59 USDC** (Save $2,611 vs $2,670 Separate)
 
-Instead of paying $2,651 across 129 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 129 production kits + 131 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,651 across 130 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 130 production kits + 132 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 | [TermGuard x402](https://termguard.psyverse.fun) | Terminal fingerprinting (`DA1`/`XTVERSION`/`OSC 10-12`), `OSC 52`/`8` & SSH `SendEnv` firewall | `$0.002–$0.003` / `$19 Kit` | [`/mcp`](https://termguard.psyverse.fun/mcp) |
+- 🛡️ **[ModeGuard x402](https://modeguard.psyverse.fun)** — Zero-dependency Vim `CVE-2026-160591` modeline keycode RCE, VS Code `folderOpen`, Emacs `eval:` & Git attribute firewall (`MOD-01..MOD-10`) + hardened config synthesizer (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/modeguard-x402))
 - 🛡️ **[LocalGuard x402](https://localguard.psyverse.fun)** — Zero-dependency `*.localhost` subdomain isolation, `0.0.0.0` DNS-rebinding & cookie-jar firewall (`LOC-01..LOC-10`), and Host-locked Caddy/Nginx/Node proxy generator (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/localguard-x402))
 - 🚀 **[TravisMint x402](https://travismint.psyverse.fun)** — 10-rule `.travis.yml` migration risk auditor (`TRV-01..TRV-10`), SHA-pinned GitHub Actions workflow transpiler, and CI runner TCO calculator (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/travismint-x402))
 - ⚡ **[PerfGuard x402](https://perfguard.psyverse.fun)** — Deterministic V8/Chrome `.cpuprofile` grader (`PFD-01..PFD-10`), flamegraph SVG renderer & regression CI gate (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/perfguard-x402))
