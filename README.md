@@ -4,13 +4,14 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-134-Kit Bundle — **$59 USDC** (Save $2,687 vs $2,746 Separate)
+## 🎁 Sovereign AI Builder All-135-Kit Bundle — **$59 USDC** (Save $2,706 vs $2,765 Separate)
 
-Instead of paying $2,746 across 134 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 134 production kits + 136 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,765 across 135 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 135 production kits + 137 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
 | [TermGuard x402](https://termguard.psyverse.fun) | Terminal fingerprinting (`DA1`/`XTVERSION`/`OSC 10-12`), `OSC 52`/`8` & SSH `SendEnv` firewall | `$0.002–$0.003` / `$19 Kit` | [`/mcp`](https://termguard.psyverse.fun/mcp) |
+- 🛡️ **[TrackGuard x402](https://trackguard.psyverse.fun)** — Zero-dependency AI-injected user tracking, silent system-prompt spyware (`17/25` runs), covert `sendBeacon` & Sentry PII auditor (`TRK-01..TRK-10`) (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/trackguard-x402))
 - 🧊 **[MeshGuard x402](https://meshguard.psyverse.fun)** — Zero-dependency binary GLB/glTF 2.0, `TRELLIS.3` AI 3D VRAM bloat, Draco/KTX2 compression, draw-call & external URI SSRF auditor (`MSH-01..MSH-10`) (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/meshguard-x402))
 - 🎯 **[PolyCluster x402](https://polycluster.psyverse.fun)** — Zero-dependency Polymarket fresh-wallet cluster, wash-loop, pre-event surge & 10-rule orderbook forensics (`PCL-01..PCL-10`) + live Gamma/Data-API market scanner (`$0.01–$0.05/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/polycluster-x402))
 - 🔐 **[GrantGuard x402](https://grantguard.psyverse.fun)** — Zero-dependency MCP OAuth 2.1, RFC 9728 Protected Resource Metadata, RFC 8707 Confused-Deputy & DCR Redirect SSRF firewall (`GRT-01..GRT-10`) + scaffold generator (`$0.01/call` Base USDC · `$19` MIT Kit · [GitHub](https://github.com/gewenbo01-debug/grantguard-x402))
