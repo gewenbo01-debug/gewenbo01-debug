@@ -4,9 +4,9 @@
 
 ---
 
-## 🎁 Sovereign AI Builder All-130-Kit Bundle — **$59 USDC** (Save $2,611 vs $2,670 Separate)
+## 🎁 Sovereign AI Builder All-131-Kit Bundle — **$59 USDC** (Save $2,630 vs $2,689 Separate)
 
-Instead of paying $2,651 across 130 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 130 production kits + 132 live MCP/x402 tools in one instant ZIP download**:
+Instead of paying $2,651 across 131 separate kits, **one single `$59+ USDC/USDT` transaction** to `0x240C74A953Fc04Fe8cD713c68b53e94d9b449F8C` (Base, Arbitrum, Polygon, Ethereum, or Optimism) unlocks **all 131 production kits + 133 live MCP/x402 tools in one instant ZIP download**:
 
 0. **Free Runnable Starter Sample (0-Risk Test First)**: [**sovereign-ai.psyverse.fun/sample**](https://sovereign-ai.psyverse.fun/sample) (6 production files, run `node verify-sample.mjs` in 5s before buying).
 1. **Unified Storefront & Instant 5-Chain Checkout**: [**sovereign-ai.psyverse.fun**](https://sovereign-ai.psyverse.fun) (interactive ROI calculator + instant `$59` 5-chain USDC/USDT auto-unlock ZIP + [**PayPal $59**](https://paypal.me/gewenbo888/59) + [**WeChat & Alipay**](https://psyverse.fun/payment)).
